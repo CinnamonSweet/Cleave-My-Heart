@@ -1,0 +1,116 @@
+label chapter1:
+    scene bg_VilHouse
+    "Neige peered through Vil's open doorway. He hadn't meant to at first, but he was concerned when he had found Vil's front door wide open."
+    show neige concerned at left with moveinleft
+    "He strained his eyes trying to find any reason for why Vil's door stood agape."
+    hide neige
+    show neige concerned at left 
+    with move
+    nei "Vil... {p}are you there?"
+    "He couldn't get a full look at the room and its contents, helped by the fact that it was so late at night and Vil hadn't left a single light on."
+    "The floor up until only a couple paces inside seemed to be littered with thousands of shards of broken glass. Anything reflective seemed to be shattered on the ground."
+    "Neige thinks it seems like there must have been some kind of fight in there or something. After all, he doesn't know how or why else Vil's couch or coffee table would seemingly be used as a barracade."
+    "He had a very bad feeling about this but what else was he supposed to do?"
+    "Vil still hadn't answered him and it's not like Vil would willingly have his home like this."
+    "He hesitantly took a step into Vil's living room. When he got into Vil's house he didn't know how to explain it but the air changed immediately."
+    "Outside it had a bit heavier of a feeling, the moisture in the air picking up because of the fall having picked up."
+    "Inside it was cold and sharp. He didn't know why or how. But, it was like stepping into a deep freezer."
+    "That wasn't to mention how as soon as he walked in his hair stood on end. It felt like he was a full-body goosebump, if it was from the cold or from something else he wasn't sure."
+    "He cannot think of any real way to describe the feeling. He just knows that something wasn't fully right here."
+    "And every additional second in Vil's house made it all the more evident that Vil would never want to be in these conditions."
+    jump tutorialminigame
+
+label moviescenep2:
+    scene bg_VilHouse
+    "The gears were turning in Neige's head until suddenly he threw himself backwards a couple steps as he realized the implications."
+    show neige concerned
+    nei "Why would he... {w} why would he do this..."
+    extend "Vil! Oh no!"
+    "Neige didn't know why he was shouting really, he didn't know what else he could do either. It felt like this entire place dampened his voice. Muting him as though his voice, and by extension him, were never meant to exist in this space in the first place."
+    hide neige
+    "Neige needed to find Vil now. But... he didn't know where to check."
+    #all will lead to a pop up screamer jumpscare
+    menu:
+        "Upstairs":
+            jump moviestairs
+        "Kitchen":
+            jump moviekitchen
+        "Bathroom":
+            jump moviebathroom
+
+label moviestairs:
+    "Neige headed towards the stairs. Steeling himself he decided to walk up the stairs."
+    "He hesitantly went to take one step up the stairs."
+    "And once he realized he was safe he decided to take one more, then another, then another..."
+    scene bg_housestairs
+    "By the time all of his anxities were quelled he realized that he had already gotten upstairs."
+    "The house itself seemed to be normal, but at the top of the stairs he again found another shattered mirror."
+    show neige scared
+    nei "I never realized how many mirrors you've had up until now..."
+    hide neige
+    "Neige slowly creeped through the hallway trying to find some form of life. And yet, it seemed like the only signs he would get would be the same we'd get on Mars."
+    "All he could find were worn aware traces, as though Vil had his encounter with whatever he was fighting in his home... not today, not yesterday... but far before with only the lack of dust giving the truth away."
+    scene bg_househallway
+
+
+label moviekitchen:
+    "Neige decided the best course of action would be going into Vil's kitchen. After all, Vil had all his knives and knife-adjacent objects in there."
+    "Even if Vil wasn't in there he could get at least something to defend himself from whatever Vil was fighting in his own home."
+    scene bg_housekitchen
+    "Neige looked around the kitchen. It wasn't in disarray per say but it sure was clear that something had happened."
+    "... Neige grabbed a knife."
+    nei "Well... I wouldn't want to do this but I don't know"
+
+label moviebathroom:
+    "Of course! The bathroom! Why didn't he think of it sooner?"
+    "If Vil were to hide out anywhere on the first floor it would {b}have{/b} to be the bathroom!"
+    "After all, it was the only room on the first floor of Vil's house that actually had locks."
+    "Neige decided he had to try and make pace as quickly as possible to Vil's bathroom."
+    scene bg_housebathroom
+    "He threw himself against the door, pounding against it's wooden surface with all the force he could muster."
+    #play door knock audio, I'll find something and if I cannot I'll just record knocking on a door
+    nei "Vil! Are you in there?!"
+    "Hopefully if he could find him he'd finally explain to him what was going on!"
+    #play door knock audio, I'll find something and if I cannot I'll just record knocking on a door
+    nei "Vil! Are you in there?!"
+    "Hopefully if he could find him he'd finally explain to him what was going on!"
+    nei "Vil please! Please let me-"
+    "He'd explain the entire thing to him and then everything would be fine because they'd be able to talk this out."
+    #play door knocking audio
+    "The door opened lazily. He had pounded the door until he had thought it was going to leave splinters in him... {p}and it opened as though he had gently pushed it with the tip of his finger."
+    nei "Vil... are you in here?"
+    "The deafening silence welcomed him."
+    "Vil wasn't in the bathroom."
+    menu:
+        nei "What should I do..."
+        "Inspect the room":
+            nei "Something seems wrong in here..."
+            """Neige forced his attention to the mirror that hung above the sink. It was an elegant thing much like all else Vil kept in his life."
+            It was smashed through.
+            He thinks he sees something in the corner of the mirror.
+            In fact, he thinks th-"""
+            #this is where it would jump to the pop-up screamer
+        "Leave and check another room":
+            "Neige decided that he didn't want to linger in the room. He grimaced, which looked wrong on his angelic face and decided he'd have to check some place else."
+
+label endoffilming:
+    ("Director") "That's a wrap!"
+    show director at left
+    ("Director")"Neige, that was beautiful! I could almost think you were going to die if it wasn't for Fred sticking that camera in your face!"
+    show Neige happy at midright
+    nei "Oh! Really? That's such a nice thing to say. But, I think that Vil was the real star here."
+    nei "I don't think I could have performed nearly as well if he didn't do such a good job with his role."
+    "Vil walked out of the hall of mirrors and all of its shards of movie glass. If he didn't get this fake blood off his face now he might actually kill someone."
+    vi "I'll be in my trailer."
+    "That was all the warning he needed to give for his behavior before he started walking."
+    "He had some makeup wipes in there and they should be useful for trying to get the fake blood off his face before he went over to crafty to get lunch."
+    nei "Oh! Vivi, wait! I need to head over to my trailer anyways, so why don't we go together?"
+    "Vil looked at Neige a bit annoyed. He, oh so conveniently, needed to also go to his trailer? As though he wasn't in the middle of a conversation with the director before Vil had announced his departure."
+    "But Vil thinks it's at least better to have safety in numbers. Sure nothing had happened before with this shoot, but you can never be fully certain."
+    "So, he chose to let Neige just come along even if it was a little grating how flippantly he ended his conversation with the director. Over something as little as walking him to his trailer."
+    "He continued to walk without a word. If Neige really wanted to come along, he'd have to chase him. After all, Vil wasn't going to wait for him."
+    hide Neige
+    hide director
+    scene bg_backlot
+    "And chase he sure did."
+    "Vil soon found himself with a little annoyance behind him that he couldn't shake. He had thought that he'd made himself clear but it seems like he'd have to be downright rude in order for Neige to leave him alone!"
