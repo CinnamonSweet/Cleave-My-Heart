@@ -26,7 +26,7 @@ label start:
     show darkmirror at midleft
     show crow neutral at midright
 
-    mir "crowly poo i got you"
+    mir "I searched far and I have searched wide. There is nothing that has escaped my eyes."
 
     #mirror explains all the upcoming boys and silohettes of them show up as he does so
 

@@ -1,4 +1,5 @@
 #sets up the schedule for the time frame
+#moved these here to fix a bug I was receiving
 default Month = ["September", "October", "November", "December", "January", "February", "March", "April", "May", "June"]
 default currentmonth = 0
 default season = ["Fall", "Winter", "Spring"]

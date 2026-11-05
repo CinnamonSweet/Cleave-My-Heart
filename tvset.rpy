@@ -51,7 +51,10 @@ label moviestairs:
     "Neige slowly creeped through the hallway trying to find some form of life. And yet, it seemed like the only signs he would get would be the same we'd get on Mars."
     "All he could find were worn aware traces, as though Vil had his encounter with whatever he was fighting in his home... not today, not yesterday... but far before with only the lack of dust giving the truth away."
     scene bg_househallway
-
+    menu:
+        "The air is cold and stale":
+            """It didn't make much sense but the air felt stale, as though there was no circulation between the upper and lower floors.
+            It was like there was nothing quite stopping """
 
 label moviekitchen:
     "Neige decided the best course of action would be going into Vil's kitchen. After all, Vil had all his knives and knife-adjacent objects in there."
@@ -68,15 +71,20 @@ label moviebathroom:
     "Neige decided he had to try and make pace as quickly as possible to Vil's bathroom."
     scene bg_housebathroom
     "He threw himself against the door, pounding against it's wooden surface with all the force he could muster."
+    #pickabay.com "Knocking on Door" by freesound_community was used here link:https://pixabay.com/sound-effects/household-knocking-on-door-6022/
+    #placeholder sound is being used until I can make the sound effect myself
+    play sound knockknock
     #play door knock audio, I'll find something and if I cannot I'll just record knocking on a door
     nei "Vil! Are you in there?!"
     "Hopefully if he could find him he'd finally explain to him what was going on!"
     #play door knock audio, I'll find something and if I cannot I'll just record knocking on a door
+    play sound knockknock
     nei "Vil! Are you in there?!"
     "Hopefully if he could find him he'd finally explain to him what was going on!"
     nei "Vil please! Please let me-"
     "He'd explain the entire thing to him and then everything would be fine because they'd be able to talk this out."
     #play door knocking audio
+    play sound knockknock
     "The door opened lazily. He had pounded the door until he had thought it was going to leave splinters in him... {p}and it opened as though he had gently pushed it with the tip of his finger."
     nei "Vil... are you in here?"
     "The deafening silence welcomed him."
@@ -92,6 +100,8 @@ label moviebathroom:
             #this is where it would jump to the pop-up screamer
         "Leave and check another room":
             "Neige decided that he didn't want to linger in the room. He grimaced, which looked wrong on his angelic face and decided he'd have to check some place else."
+            "Neige took a hesitant step outside and-"
+            #this is where it would jump to pop up
 
 label endoffilming:
     ("Director") "That's a wrap!"

@@ -9,9 +9,12 @@ default LiliaLove = 0
 default TreyLust = 0
 default dayofmonth = 3 #The first day where date matters in the game is the 3rd of September
 default dayofweek = 0 #0 is Monday
+default 
+
 
 #booleans
 default NeigeUnlocked = False
+default CaterChosen = False
 
 #Array variables to be a little more human-readable
 #I think I'll get rid of July and August as options bc of summer break and this taking place over one school year
