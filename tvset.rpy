@@ -7,20 +7,17 @@ label chapter1:
     show neige concerned at left 
     with move
     nei "Vil... {p}are you there?"
-    "He couldn't get a full look at the room and its contents, helped by the fact that it was so late at night and Vil hadn't left a single light on."
-    "The floor up until only a couple paces inside seemed to be littered with thousands of shards of broken glass. Anything reflective seemed to be shattered on the ground."
-    "Neige thinks it seems like there must have been some kind of fight in there or something. After all, he doesn't know how or why else Vil's couch or coffee table would seemingly be used as a barracade."
-    "He had a very bad feeling about this but what else was he supposed to do?"
-    "Vil still hadn't answered him and it's not like Vil would willingly have his home like this."
-    "He hesitantly took a step into Vil's living room. When he got into Vil's house he didn't know how to explain it but the air changed immediately."
-    "Outside it had a bit heavier of a feeling, the moisture in the air picking up because of the fall having picked up."
-    "Inside it was cold and sharp. He didn't know why or how. But, it was like stepping into a deep freezer."
-    "That wasn't to mention how as soon as he walked in his hair stood on end. It felt like he was a full-body goosebump, if it was from the cold or from something else he wasn't sure."
-    "He cannot think of any real way to describe the feeling. He just knows that something wasn't fully right here."
-    "And every additional second in Vil's house made it all the more evident that Vil would never want to be in these conditions."
-    jump tutorialminigame
-
-label moviescenep2:
+    """He couldn't get a full look at the room and its contents, helped by the fact that it was so late at night and Vil hadn't left a single light on.
+    The floor up until only a couple paces inside seemed to be littered with thousands of shards of broken glass. Anything reflective seemed to be shattered on the ground.
+    Neige thinks it seems like there must have been some kind of fight in there or something. After all, he doesn't know how or why else Vil's couch or coffee table would seemingly be used as a barracade.
+    He had a very bad feeling about this but what else was he supposed to do?
+    Vil still hadn't answered him and it's not like Vil would willingly have his home like this.
+    He hesitantly took a step into Vil's living room. When he got into Vil's house he didn't know how to explain it but the air changed immediately.
+    Outside it had a bit heavier of a feeling, the moisture in the air picking up because of the fall having picked up."
+    Inside it was cold and sharp. He didn't know why or how. But, it was like stepping into a deep freezer.
+    That wasn't to mention how as soon as he walked in his hair stood on end. It felt like he was a full-body goosebump, if it was from the cold or from something else he wasn't sure.
+    He cannot think of any real way to describe the feeling. He just knows that something wasn't fully right here.
+    And every additional second in Vil's house made it all the more evident that Vil would never want to be in these conditions."""
     scene bg_VilHouse
     "The gears were turning in Neige's head until suddenly he threw himself backwards a couple steps as he realized the implications."
     show neige concerned
@@ -40,7 +37,12 @@ label moviescenep2:
 
 label moviestairs:
     """Upstairs... he didn't know why but that sounded like the best possible option at the moment.
-    He took a deep breath and turned to look towards the stairs.{p} It was unnatural how the world around him seemed to """
+    He took a deep breath and turned to look towards the stairs.{p} When he looked up he couldn't help but feel that sense of unease deepen further.
+    There was something off with what was upstairs. The air seemed to still, and the fine particulate matter that constantly floats in the air seemed to never cross that threshold. The air up there untouched by the dregs down below.
+    He couldn't fully make out what was up there all he was certain of was that whatever it was was not working on the same reality as him."""
+    show neige hesitant at center
+    nei "Well... I don't want to do this but Vil needs me!"
+    """Neige shut his eyes as hard as he could so that he could"""
     scene bg_housestairs
     "By the time all of his anxities were quelled he realized that he had already gotten upstairs."
     "The house itself seemed to be normal, but at the top of the stairs he again found another shattered mirror."
@@ -75,16 +77,13 @@ label moviebathroom:
     #pickabay.com "Knocking on Door" by freesound_community was used here link:https://pixabay.com/sound-effects/household-knocking-on-door-6022/
     #placeholder sound is being used until I can make the sound effect myself
     play sound knockknock
-    #play door knock audio, I'll find something and if I cannot I'll just record knocking on a door
     nei "Vil! Are you in there?!"
     "Hopefully if he could find him he'd finally explain to him what was going on!"
-    #play door knock audio, I'll find something and if I cannot I'll just record knocking on a door
     play sound knockknock
     nei "Vil! Are you in there?!"
     "Hopefully if he could find him he'd finally explain to him what was going on!"
     nei "Vil please! Please let me-"
     "He'd explain the entire thing to him and then everything would be fine because they'd be able to talk this out."
-    #play door knocking audio
     play sound knockknock
     "The door opened lazily. He had pounded the door until he had thought it was going to leave splinters in him... {p}and it opened as though he had gently pushed it with the tip of his finger."
     nei "Vil... are you in here?"
