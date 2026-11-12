@@ -39,15 +39,22 @@ label moviestairs:
     """Upstairs... he didn't know why but that sounded like the best possible option at the moment.
     He took a deep breath and turned to look towards the stairs.{p} When he looked up he couldn't help but feel that sense of unease deepen further.
     There was something off with what was upstairs. The air seemed to still, and the fine particulate matter that constantly floats in the air seemed to never cross that threshold. The air up there untouched by the dregs down below.
-    He couldn't fully make out what was up there all he was certain of was that whatever it was was not working on the same reality as him."""
+    He couldn't fully make out what was up there all he was certain of was that whatever it was was not working on the same reality as him.
+    After all, if it was then the dust in the air shouldn't seem like it just bounces off the empty space like there was a celieng there."""
     show neige hesitant at center
-    nei "Well... I don't want to do this but Vil needs me!"
-    """Neige shut his eyes as hard as he could so that he could"""
+    """Neige shut his eyes as hard as he could so that he could and took as many hesitant steps over as he could.
+    It felt excruciating to do, but not doing it could spell out who knows what kind of horrible fate for Vil."""
+    nei "It'll be fine... I'm sure I'll be fine...."
+    "And yet Neige felt like there was more and more to fear. But he continued to just keep stepping and stepping until his heavy heart would stop beating so fast."
     scene bg_housestairs
     "By the time all of his anxities were quelled he realized that he had already gotten upstairs."
     "The house itself seemed to be normal, but at the top of the stairs he again found another shattered mirror."
     show neige scared
-    nei "I never realized how many mirrors you've had up until now..."
+    nei "Oh..."
+    extend "I never thought you had these many mirrors until now...."
+    "Neige let out a hesitant laugh."
+    #change neige scared to neige hesitant
+    nei "Vil, why would you need so many in the first place. {p}I wouldn't have thought there would be any need for this many of anything."
     hide neige
     "Neige slowly creeped through the hallway trying to find some form of life. And yet, it seemed like the only signs he would get would be the same we'd get on Mars."
     "All he could find were worn aware traces, as though Vil had his encounter with whatever he was fighting in his home... not today, not yesterday... but far before with only the lack of dust giving the truth away."
@@ -56,8 +63,12 @@ label moviestairs:
         "The air is cold and stale":
             """It didn't make much sense but the air felt stale, as though there was no circulation between the upper and lower floors.
             It was like there was some kind of invisible barrier between the two. Like a magnetic field with how consistent and permanent the lack of flow seemed.
+            No, scratch that, stronger than a magnetic field. After all, a magnetic field could have still left some flow between the two
             He stood in place at the threshold of the change for a bit of time.
-            Just... {w}marveling at the odd shift in environment."""
+            Just... {w}marveling at the odd shift in environment.
+            Downstairs he had already thought it felt like a place outside of normal time, up here it felt like he had stepped into another dimension."""
+    "But he continued forth... continued as the hallway seemed to stretch on farther and farther than it should have."
+    mysteryman "{cps=*0.75}"
 
 label moviekitchen:
     "Neige decided the best course of action would be going into Vil's kitchen. After all, Vil had all his knives and knife-adjacent objects in there."
