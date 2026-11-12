@@ -2,5 +2,5 @@
 label schoolschedule:
     #change this code later to possibly be more randomized.
     if CaterChosen == True && month >= 1:
-        #choose 
+        #figure out how to do random chance
         

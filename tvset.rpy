@@ -39,9 +39,8 @@ label moviescenep2:
             jump moviebathroom
 
 label moviestairs:
-    "Neige headed towards the stairs. Steeling himself he decided to walk up the stairs."
-    "He hesitantly went to take one step up the stairs."
-    "And once he realized he was safe he decided to take one more, then another, then another..."
+    """Upstairs... he didn't know why but that sounded like the best possible option at the moment.
+    He took a deep breath and turned to look towards the stairs.{p} It was unnatural how the world around him seemed to """
     scene bg_housestairs
     "By the time all of his anxities were quelled he realized that he had already gotten upstairs."
     "The house itself seemed to be normal, but at the top of the stairs he again found another shattered mirror."
@@ -54,7 +53,9 @@ label moviestairs:
     menu:
         "The air is cold and stale":
             """It didn't make much sense but the air felt stale, as though there was no circulation between the upper and lower floors.
-            It was like there was nothing quite stopping """
+            It was like there was some kind of invisible barrier between the two. Like a magnetic field with how consistent and permanent the lack of flow seemed.
+            He stood in place at the threshold of the change for a bit of time.
+            Just... {w}marveling at the odd shift in environment."""
 
 label moviekitchen:
     "Neige decided the best course of action would be going into Vil's kitchen. After all, Vil had all his knives and knife-adjacent objects in there."
