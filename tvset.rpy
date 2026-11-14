@@ -68,7 +68,9 @@ label moviestairs:
             Just... {w}marveling at the odd shift in environment.
             Downstairs he had already thought it felt like a place outside of normal time, up here it felt like he had stepped into another dimension."""
     "But he continued forth... continued as the hallway seemed to stretch on farther and farther than it should have."
-    mysteryman "{cps=*0.75}"
+    #cue Nightmare creature behind Neige talking to him and trying to touch him and get him to look at it
+    mysteryman "{cps=*0.75}..."
+    "Neige felt light breathing down his neck, it wasn't like he could here it but he could feel {i}something{/i} that resembelled"
 
 label moviekitchen:
     "Neige decided the best course of action would be going into Vil's kitchen. After all, Vil had all his knives and knife-adjacent objects in there."
@@ -76,7 +78,8 @@ label moviekitchen:
     scene bg_housekitchen
     "Neige looked around the kitchen. It wasn't in disarray per say but it sure was clear that something had happened."
     "... Neige grabbed a knife."
-    nei "Well... I wouldn't want to do this but I don't know"
+    nei "Well... I wouldn't want to do this but I still have no clue what's going on here..."
+    
 
 label moviebathroom:
     "Of course! The bathroom! Why didn't he think of it sooner?"
