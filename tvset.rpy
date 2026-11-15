@@ -20,7 +20,7 @@ label chapter1:
     "The glass he'd found was sharp around the edges, but dull where it counted. The splinters of Vil's table looked both crooked, yet smoothed. "
     "And every additional second in Vil's house made it all the more evident that something was wrong."
     scene bg_VilHouse
-    "The gears were turning in Neige's head until suddenly he threw himself backwards a couple steps as he realized the implications."
+    "The gears begin turning in Neige's head until suddenly he threw himself backwards a couple steps as he realized the implications."
     show neige concerned
     nei "Why would he... {w} why would he do this..."
     extend "Vil! Oh no!"
