@@ -7,17 +7,17 @@ label chapter1:
     show neige concerned at left 
     with move
     nei "Vil... {p}are you there?"
-    """He couldn't get a full look at the room and its contents, helped by the fact that it was so late at night and Vil hadn't left a single light on.
-    The floor up until only a couple paces inside seemed to be littered with thousands of shards of broken glass. Anything reflective seemed to be shattered on the ground.
-    Neige thinks it seems like there must have been some kind of fight in there or something. After all, he doesn't know how or why else Vil's couch or coffee table would seemingly be used as a barracade.
-    He had a very bad feeling about this but what else was he supposed to do?
-    Vil still hadn't answered him and it's not like Vil would willingly have his home like this.
-    He hesitantly took a step into Vil's living room. When he got into Vil's house he didn't know how to explain it but the air changed immediately.
-    Outside it had a bit heavier of a feeling, the moisture in the air picking up because of the fall having picked up."
-    Inside it was cold and sharp. He didn't know why or how. But, it was like stepping into a deep freezer.
-    That wasn't to mention how as soon as he walked in his hair stood on end. It felt like he was a full-body goosebump, if it was from the cold or from something else he wasn't sure.
-    He cannot think of any real way to describe the feeling. He just knows that something wasn't fully right here.
-    And every additional second in Vil's house made it all the more evident that Vil would never want to be in these conditions."""
+    "He couldn't get a full look at the room and its contents, helped by the fact that it was so late at night and Vil hadn't left a single light on."
+    "The floor up until only a couple paces inside seemed to be littered with thousands of shards of broken glass. Anything reflective seemed to be shattered on the ground."
+    "Neige thinks it seems like there must have been some kind of fight in there or something. He doesn't know how or why else Vil's couch or coffee table would seemingly be used as a barracade."
+    "He had a very bad feeling about this but what else was he supposed to do?"
+    "Vil still hadn't answered him and it's not like Vil would willingly have his home like this."
+    "He hesitantly took a step into Vil's living room. When he got into Vil's house he didn't know how to explain it but the air changed immediately."
+    "Outside it had a bit heavier of a feeling, the moisture in the air picking up because of the fall having picked up."
+    "Inside it was cold and sharp. He didn't know why or how. But, it was like stepping into a deep freezer."
+    "That wasn't to mention how as soon as he walked in his hair stood on end. It felt like he was a full-body goosebump, if it was from the cold or from something else he wasn't sure."
+    "He cannot think of any real way to describe the feeling. He just knows that something wasn't fully right here."
+    "And every additional second in Vil's house made it all the more evident that Vil would never want to be in these conditions."
     scene bg_VilHouse
     "The gears were turning in Neige's head until suddenly he threw himself backwards a couple steps as he realized the implications."
     show neige concerned
@@ -36,55 +36,53 @@ label chapter1:
             jump moviebathroom
 
 label moviestairs:
-    """Upstairs... he didn't know why but that sounded like the best possible option at the moment.
-    He took a deep breath and turned to look towards the stairs.{p} When he looked up he couldn't help but feel that sense of unease deepen further.
-    There was something off with what was upstairs. The air seemed to still, and the fine particulate matter that constantly floats in the air seemed to never cross that threshold. The air up there untouched by the dregs down below.
-    He couldn't fully make out what was up there all he was certain of was that whatever it was was not working on the same reality as him.
-    After all, if it was then the dust in the air shouldn't seem like it just bounces off the empty space like there was a celieng there."""
+    "Upstairs... he didn't know why but that sounded like the best possible option at the moment."
+    "He took a deep breath and turned to look towards the stairs.{p} When he looked up he couldn't help but feel that sense of unease deepen further."
+    "There was something off with what was upstairs. The air seemed to still, and the fine particulate matter that constantly floats in the air seemed to never cross that threshold. The air up there untouched by the dregs down below."
+    "He couldn't fully make out what was up there all he was certain of was that whatever it was did not seem to work on the same reality as him."
+    "if it was then the dust in the air shouldn't seem like it just bounces off the empty space, like there was a ceiling there."
     show neige hesitant at center
-    """Neige shut his eyes as hard as he could so that he could and took as many hesitant steps over as he could.
-    It felt excruciating to do, but not doing it could spell out who knows what kind of horrible fate for Vil."""
-    nei "It'll be fine... I'm sure I'll be fine...."
-    "And yet Neige felt like there was more and more to fear. But he continued to just keep stepping and stepping until his heavy heart would stop beating so fast."
+    nei "Well... I don't want to do this but Vil needs me!"
+    "Neige shut his eyes as hard as he could so that he could and took as many hesitant steps over as he could."
+    "It felt excruciating to do, but not doing it could spell out who knows what horrible fate for Vil..."
+    nei "{size=*0.5}It'll be fine... I'm sure it'll allllll be fine..."
+    "And yet, Neige felt like there was more and more to fear. But he continued to just keep stepping and stepping until his heavy heart would stop beating so fast."
     scene bg_housestairs
     "By the time all of his anxities were quelled he realized that he had already gotten upstairs."
     "The house itself seemed to be normal, but at the top of the stairs he again found another shattered mirror."
     show neige scared
     nei "Oh..."
-    extend "I never thought you had these many mirrors until now...."
+    extend "I never realized... how many mirrors you've had until now..."
     "Neige let out a hesitant laugh."
-    #change neige scared to neige hesitant
-    nei "Vil, why would you need so many in the first place. {p}I wouldn't have thought there would be any need for this many of anything."
     hide neige
     "Neige slowly creeped through the hallway trying to find some form of life. And yet, it seemed like the only signs he would get would be the same we'd get on Mars."
     "All he could find were worn aware traces, as though Vil had his encounter with whatever he was fighting in his home... not today, not yesterday... but far before with only the lack of dust giving the truth away."
     scene bg_househallway
     menu:
         "The air is cold and stale":
-            """It didn't make much sense but the air felt stale, as though there was no circulation between the upper and lower floors.
-            It was like there was some kind of invisible barrier between the two. Like a magnetic field with how consistent and permanent the lack of flow seemed.
-            No, scratch that, stronger than a magnetic field. After all, a magnetic field could have still left some flow between the two
-            He stood in place at the threshold of the change for a bit of time.
-            Just... {w}marveling at the odd shift in environment.
-            Downstairs he had already thought it felt like a place outside of normal time, up here it felt like he had stepped into another dimension."""
-    "But he continued forth... continued as the hallway seemed to stretch on farther and farther than it should have."
+            "It didn't make much sense but the air felt stale, as though there was no circulation between the upper and lower floors."
+            "It was like there was some kind of invisible barrier between the two. Like a magnetic field with how consistent and permanent the lack of flow seemed."
+            "No, scratch that, stronger than a magnetic field; a magnetic field would have left some minor amount of flow between the two."
+            "He stood in place at the threshold of the change for a bit of time."
+            "Just... {w}marveling at the odd shift in environment."
+    "Downstairs he had already thought it felt like a place outside of normal time, but up here it felt like he had stepped into a pocket dimension that was in no time at all."
+    "He continued forth... going down the hallway as it seemed to stretch on further and further than it reasonably should."
     #cue Nightmare creature behind Neige talking to him and trying to touch him and get him to look at it
-    mysteryman "{cps=*0.75}..."
-    "Neige felt light breathing down his neck, it wasn't like he could here it but he could feel {i}something{/i} that resembelled"
+    mysteryman "{cps=*0.33}..."
+    "Neige felt light breathing down his neck, it wasn't like he could hear it but he could {i}something{/i} that resembled breath but cold tickle his neck."
 
 label moviekitchen:
-    "Neige decided the best course of action would be going into Vil's kitchen. After all, Vil had all his knives and knife-adjacent objects in there."
+    "Neige decided the best course of action would be going into Vil's kitchen. Vil had all his knives and knife-adjacent objects in there."
     "Even if Vil wasn't in there he could get at least something to defend himself from whatever Vil was fighting in his own home."
     scene bg_housekitchen
     "Neige looked around the kitchen. It wasn't in disarray per say but it sure was clear that something had happened."
     "... Neige grabbed a knife."
     nei "Well... I wouldn't want to do this but I still have no clue what's going on here..."
-    
 
 label moviebathroom:
     "Of course! The bathroom! Why didn't he think of it sooner?"
     "If Vil were to hide out anywhere on the first floor it would {b}have{/b} to be the bathroom!"
-    "After all, it was the only room on the first floor of Vil's house that actually had locks."
+    "It was the only room on the first floor of Vil's house that actually had locks."
     "Neige decided he had to try and make pace as quickly as possible to Vil's bathroom."
     scene bg_housebathroom
     "He threw himself against the door, pounding against it's wooden surface with all the force he could muster."
@@ -107,10 +105,10 @@ label moviebathroom:
         nei "What should I do..."
         "Inspect the room":
             nei "Something seems wrong in here..."
-            """Neige forced his attention to the mirror that hung above the sink. It was an elegant thing much like all else Vil kept in his life."
-            It was smashed through.
-            He thinks he sees something in the corner of the mirror.
-            In fact, he thinks th-"""
+            "Neige forced his attention to the mirror that hung above the sink. It was an elegant thing much like all else Vil kept in his life."
+            "It was smashed through."
+            "He thinks he sees something in the corner of the mirror."
+            "In fact, he thinks th-"
             #this is where it would jump to the pop-up screamer
         "Leave and check another room":
             "Neige decided that he didn't want to linger in the room. He grimaced, which looked wrong on his angelic face and decided he'd have to check some place else."
@@ -132,7 +130,7 @@ label endoffilming:
     "Vil looked at Neige a bit annoyed. He, oh so conveniently, needed to also go to his trailer? As though he wasn't in the middle of a conversation with the director before Vil had announced his departure."
     "But Vil thinks it's at least better to have safety in numbers. Sure nothing had happened before with this shoot, but you can never be fully certain."
     "So, he chose to let Neige just come along even if it was a little grating how flippantly he ended his conversation with the director. Over something as little as walking him to his trailer."
-    "He continued to walk without a word. If Neige really wanted to come along, he'd have to chase him. After all, Vil wasn't going to wait for him."
+    "He continued to walk without a word. If Neige really wanted to come along, he'd have to chase him. Vil wasn't going to wait for him."
     hide Neige
     hide director
     scene bg_backlot
