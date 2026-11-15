@@ -1,8 +1,12 @@
 label chapter1:
-    scene bg_VilHouse
-    "Neige hestitantly peered through the doorway."
-    show neige concerned at left with moveinleft
-    "He strained his eyes trying to find any reason for why Vil's door stood agape."
+    scene bg_VilHouseExt
+    "Neige ran, his pace frantic but his breathing steady. His face was strained and his expression striken with fear and panic."
+    "The sound of his footsteps could be heard a mile away on the sidewalk the steady bounds making it seem as though a horse had come trotting down the neighborhood."
+    show neige concerned at center with moveinright
+    nei "Come on. Come on. Come on!"
+    "He came to a sudden stop, scanning the facade for the address."
+    nei "Vil's house! Please... please let this 
+    #"He strained his eyes trying to find any reason for why Vil's door stood agape."
     hide neige
     show neige concerned at left 
     with move
@@ -21,10 +25,7 @@ label chapter1:
     "And every additional second in Vil's house made it all the more evident that something was wrong."
     scene bg_VilHouse
     "The gears begin turning in Neige's head until suddenly he threw himself backwards a couple steps as he realized the implications."
-    "Neige whipped his head around, as though he could hear "
     show neige concerned
-    nei "Why would he... {w} why would he do this..."
-    extend "Vil! Oh no!"
     "Neige didn't know why he was shouting really, he didn't know what else he could do either. It felt like this entire place dampened his voice. Muting him as though his voice, and by extension him, were never meant to exist in this space in the first place."
     hide neige
     "Neige needed to find Vil now. But... he didn't know where to check."
