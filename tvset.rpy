@@ -1,6 +1,6 @@
 label chapter1:
     scene bg_VilHouse
-    "Neige peered through Vil's open doorway. He hadn't meant to at first, but he was concerned when he had found Vil's front door wide open."
+    "Neige hestitantly peered through the doorway."
     show neige concerned at left with moveinleft
     "He strained his eyes trying to find any reason for why Vil's door stood agape."
     hide neige
@@ -16,11 +16,12 @@ label chapter1:
     "Outside his house, the air was more normal. Heavy with moisture, the night overwhelmed it with dew."
     "The only thing that was crisp out there was the leaves, dried and decrepid, waiting for the winter to inevitabley take them away."
     "Every hair was on it's end from the moment he stepped in. His whole body became one big goose-bump."
-    "And now, the feeling was only getting worse. He wasn't quite sure how to explain it, but everything around him seemed...wrong. Almost fake, in a sense."
+    "And now, the feeling is only getting worse. He issn't quite sure how to explain it, but everything around him seems...off. Almost fake, in a sense."
     "The glass he'd found was sharp around the edges, but dull where it counted. The splinters of Vil's table looked both crooked, yet smoothed. "
     "And every additional second in Vil's house made it all the more evident that something was wrong."
     scene bg_VilHouse
     "The gears begin turning in Neige's head until suddenly he threw himself backwards a couple steps as he realized the implications."
+    "Neige whipped his head around, as though he could hear "
     show neige concerned
     nei "Why would he... {w} why would he do this..."
     extend "Vil! Oh no!"
