@@ -5,7 +5,7 @@ label chapter1:
     show neige concerned at center with moveinright
     nei "Come on. Come on. Come on!"
     "He came to a sudden stop, scanning the facade for the address."
-    nei "Vil's house! Please... please let this 
+    nei "Vil's house! Please... please let this "
     #"He strained his eyes trying to find any reason for why Vil's door stood agape."
     hide neige
     show neige concerned at left 
