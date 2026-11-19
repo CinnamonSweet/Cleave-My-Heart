@@ -109,6 +109,20 @@ screen say(who, what):
 
         text what id "what"
 
+screen jumpscare(location):
+    frame:
+        xpos 0.5
+        ypos 0
+        xsize 500
+        ysize 1000
+        vbox:
+            if location is "":
+                image "images/misc/Temporary Popup Jumpscare.png"
+            else:
+                image "images/misc/" + location + "jumpscare.png"
+            button:
+            text "Close"
+            action Return("")
 
     ## If there's a side image, display it above the text. Do not display on the
     ## phone variant - there's no room.
