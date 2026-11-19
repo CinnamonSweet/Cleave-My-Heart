@@ -1,17 +1,28 @@
 label chapter1:
     #need to fix the opening to make it more obvious that its in front of a building and make it more obvious he's acting
+    #remember to write in present tense
     scene bg_VilHouseExt
-    "Neige ran, his pace frantic but his breathing steady. His face was strained and his expression striken with fear and panic."
+    "Neige runs, his pace frantic but his breathing steady. His face is strained and his expression striken with fear and panic."
     "The sound of his footsteps could be heard a mile away on the sidewalk the steady bounds making it seem as though a horse had come trotting down the neighborhood."
     show neige concerned at center with moveinright
     nei "Come on. Come on. Come on!"
     "He came to a sudden stop, scanning the facade for the address."
-    nei "Vil's house! Please... please let this "
-    #"He strained his eyes trying to find any reason for why Vil's door stood agape."
+    "Neige scrambled to jump up the steps of the house's enterance, looking as though there was nothing in his mind but fear."
+    "Neige lifts up a hand towards where the door should have been, and starts knocking on the air."
+    "He looks down at his hand{w} and then up at the entrance to Vil's home."
+    "Vil's door stands agape, not open a crack or even askew to where one might have to check for mice when they get back."
+    "No.{p}It's wide open as though something was inviting his curiousity to take him further in."
     hide neige
     show neige concerned at left 
     with move
     nei "Vil... {p}are you there?"
+    "Neige is welcomed by silence, it seems like the house is empty."
+    "He moves slowly walking in. Trying to get a grand look of the room he struggles to notice anything fully."
+    "The lights are off and that's making it more difficult to see."
+    "He goes to flick the light switch next to the front door."
+    #play flicking audio
+    "There was no light."
+    nei "Well, guess I can't help it. Vil... please be okay."
     "He can't get a full look at the room and its contents, and that isn't helped by the fact that it's so late at night and Vil hasn't left a single light on."
     "The floor up until only a couple paces inside seems to be littered with thousands of shards of broken glass. Anything reflective seems to be shattered into glistening fragments of what could have been."
     "It seems like someone must've fought in here. Neige doesn't know how or why else Vil's couch or coffee table would be used as a barracade."
@@ -90,8 +101,6 @@ label moviebathroom:
     "Neige decided he had to try and make pace as quickly as possible to Vil's bathroom."
     scene bg_housebathroom
     "He threw himself against the door, pounding against it's wooden surface with all the force he could muster."
-    #pickabay.com "Knocking on Door" by freesound_community was used here link:https://pixabay.com/sound-effects/household-knocking-on-door-6022/
-    #placeholder sound is being used until I can make the sound effect myself
     play sound knockknock
     nei "Vil! Are you in there?!"
     "Hopefully if he could find him he'd finally explain to him what was going on!"
@@ -113,11 +122,11 @@ label moviebathroom:
             "It was smashed through."
             "He thinks he sees something in the corner of the mirror."
             "In fact, he thinks th-"
-            #this is where it would jump to the pop-up screamer
+            screen jumpscare("")#remember to add jumpscare location marker
         "Leave and check another room":
             "Neige decided that he didn't want to linger in the room. He grimaced, which looked wrong on his angelic face and decided he'd have to check some place else."
             "Neige took a hesitant step outside and-"
-            #this is where it would jump to pop up
+            screen jumpscare("")#2nd jumpscare marker
 
 label endoffilming:
     ("Director") "That's a wrap!"

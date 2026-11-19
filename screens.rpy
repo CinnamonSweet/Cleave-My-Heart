@@ -120,6 +120,7 @@ screen jumpscare(location):
                 image "images/misc/Temporary Popup Jumpscare.png"
             else:
                 image "images/misc/" + location + "jumpscare.png"
+                play location + "sound.mp3"
             button:
             text "Close"
             action Return("")
@@ -1640,67 +1641,72 @@ style slider_slider:
 screen endings():
     tag menu
     use game_menu(_("Endings"), scroll="viewport"):
-        vbox:
-        #note come back to add endings as I write them out
-            if persistent.bad_endc1:
-                label _("Hey Chat~")
-                text _("For 1000 bits I'll cut off a finger~")
-            else:
-                label _("???")
-                text _("Hint: Isn't he kinda... annoying?")
-            #Cater kidnaps you and keeps you in his basement
-            if persistent.bad_endc2:
-                label _("")
-                text _("")
-            else:
-                label _("???")
-                text _("Hint: ")
-            if persistent.good_endc:
-                label _("")
-                text _("")
-            else:
-                label _("???")
-                text _("Hint: ")
-            if persistent.bad_endt1:
-                label _("Say Ahhhhhh")
-                text _("You really are the prettiest teeth in my collection.")
-            else:
-                label _("???")
-                text _("Hint: Guess he was only into you for your body.")
-            if persistent.bad_endt2:
-                label _("")
-                text _("")
-            else:
-                label _("???")
-                text _("Hint: Is there something wrong Vil? You're looking quite pale?")
-            if persistent.good_endt:
-                label _("Sweetie")
-                text _("...")
-            else:
-                label _("???")
-                text _("Hint: ")
-            if persistent.bad_endr1:
-                label _("Oh, sweet papillion~")
-                text _("Beautiful Vil, I wonder what shape you shall become~")
-            else:
-                label ("???")
-                text _("Hint: ")
-            if persistent.bad_endr2:
-                label _("Bloodied and Bruised")
-                text _("Oh, Roi du Poison, you are truly the fairest of them all.")
-            else:
-                label _("???")
-                text _("Hint: You became exactly Rook's type :>")
-            if persistent.good_endr:
-                label _("Rook Happy Ending")
-                text _("You and Rook :>")
-            else:
-                label _("???")
-                text _("Hint: ")
-            if persistent.bad_endli:
-                label _("Thank You For the Meal")
-                text _("some somenody got sucken up. I I esst eat I eat his blood. I ddid. O I eat i t.")
-            else:
-                label _("???")
-                text _("Hint: Seems like you came at a bad time.")
-            
+        viewport:
+        draggable True
+        scrollbars "vertical"
+        mousewheel True
+            vbox:
+            #note come back to add endings as I write them out
+                if persistent.bad_endc1:
+                    label _("Hey Chat~")
+                    text _("For 1000 bits I'll cut off a finger~")
+                    image "images/misc/Temporary Popup Jumpscare.png"
+                else:
+                    label _("???")
+                    text _("Hint: Isn't he kinda... annoying?")
+                #Cater kidnaps you and keeps you in his basement
+                if persistent.bad_endc2:
+                    label _("")
+                    text _("")
+                else:
+                    label _("???")
+                    text _("Hint: ")
+                if persistent.good_endc:
+                    label _("")
+                    text _("")
+                else:
+                    label _("???")
+                    text _("Hint: ")
+                if persistent.bad_endt1:
+                    label _("Say Ahhhhhh")
+                    text _("You really are the prettiest teeth in my collection.")
+                else:
+                    label _("???")
+                    text _("Hint: Guess he was only into you for your body.")
+                if persistent.bad_endt2:
+                    label _("")
+                    text _("")
+                else:
+                    label _("???")
+                    text _("Hint: Is there something wrong Vil? You're looking quite pale?")
+                if persistent.good_endt:
+                    label _("Sweetie")
+                    text _("...")
+                else:
+                    label _("???")
+                    text _("Hint: ")
+                if persistent.bad_endr1:
+                    label _("Oh, sweet papillion~")
+                    text _("Beautiful Vil, I wonder what shape you shall become~")
+                else:
+                    label ("???")
+                    text _("Hint: ")
+                if persistent.bad_endr2:
+                    label _("Bloodied and Bruised")
+                    text _("Oh, Roi du Poison, you are truly the fairest of them all.")
+                else:
+                    label _("???")
+                    text _("Hint: You became exactly Rook's type :>")
+                if persistent.good_endr:
+                    label _("Rook Happy Ending")
+                    text _("You and Rook :>")
+                else:
+                    label _("???")
+                    text _("Hint: ")
+                if persistent.bad_endli:
+                    label _("Thank You For the Meal")
+                    text _("some somenody got sucken up. I I esst eat I eat his blood. I ddid. O I eat i t.")
+                else:
+                    label _("???")
+                    text _("Hint: Seems like you came at a bad time.")
+                
