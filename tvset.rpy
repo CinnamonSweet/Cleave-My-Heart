@@ -1,4 +1,5 @@
 label chapter1:
+    #need to fix the opening to make it more obvious that its in front of a building and make it more obvious he's acting
     scene bg_VilHouseExt
     "Neige ran, his pace frantic but his breathing steady. His face was strained and his expression striken with fear and panic."
     "The sound of his footsteps could be heard a mile away on the sidewalk the steady bounds making it seem as though a horse had come trotting down the neighborhood."
@@ -139,3 +140,11 @@ label endoffilming:
     scene bg_backlot
     "And chase he sure did."
     "Vil soon found himself with a little annoyance behind him that he couldn't shake. He had thought that he'd made himself clear but it seems like he'd have to be downright rude in order for Neige to leave him alone!"
+
+
+    label jumpscare:
+        init python:
+            import numpy as nu
+            import matplotlib.pyplot as mplot
+            import PIL import jumpscare
+            ImageAddress = Cleave-My-Heart/game/images/
