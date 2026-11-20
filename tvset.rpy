@@ -16,13 +16,16 @@ label chapter1:
     show neige concerned at left 
     with move
     nei "Vil... {p}are you there?"
-    "Neige is welcomed by silence, it seems like the house is empty."
+    "Neige is welcomed by silence, it seems like the house is empty. At least he hopes that the house is empty."
     "He moves slowly walking in. Trying to get a grand look of the room he struggles to notice anything fully."
     "The lights are off and that's making it more difficult to see."
     "He goes to flick the light switch next to the front door."
     #play flicking audio
     "There was no light."
-    nei "Well, guess I can't help it. Vil... please be okay."
+    nei "...well, I guess it can't be helped."
+    "Neige tried to laugh as he went to take his phone out of his pocket."
+    nei "Maybe..."
+    "He turned his "
     "He can't get a full look at the room and its contents, and that isn't helped by the fact that it's so late at night and Vil hasn't left a single light on."
     "The floor up until only a couple paces inside seems to be littered with thousands of shards of broken glass. Anything reflective seems to be shattered into glistening fragments of what could have been."
     "It seems like someone must've fought in here. Neige doesn't know how or why else Vil's couch or coffee table would be used as a barracade."
