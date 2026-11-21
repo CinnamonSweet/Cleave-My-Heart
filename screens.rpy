@@ -120,10 +120,10 @@ screen jumpscare(location):
                 image "images/misc/Temporary Popup Jumpscare.png"
             else:
                 image "images/misc/" + location + "jumpscare.png"
-                play location + "sound.mp3"
+                #play location + "sound.mp3"
             button:
-            text "Close"
-            action Return("")
+                text "Close"
+                action Return("")
 
     ## If there's a side image, display it above the text. Do not display on the
     ## phone variant - there's no room.

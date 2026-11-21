@@ -4,7 +4,7 @@ label chapter1:
     scene bg_VilHouseExt
     "Neige runs, his pace frantic but his breathing steady. His face is strained and his expression striken with fear and panic."
     "The sound of his footsteps could be heard a mile away on the sidewalk the steady bounds making it seem as though a horse had come trotting down the neighborhood."
-    show neige concerned at center with moveinright
+    show neige concerned costume at center with moveinright
     nei "Come on. Come on. Come on!"
     "He came to a sudden stop, scanning the facade for the address."
     "Neige scrambled to jump up the steps of the house's enterance, looking as though there was nothing in his mind but fear."
@@ -13,8 +13,7 @@ label chapter1:
     "Vil's door stands agape, not open a crack or even askew to where one might have to check for mice when they get back."
     "No.{p}It's wide open as though something was inviting his curiousity to take him further in."
     hide neige
-    show neige concerned at left 
-    with move
+    show neige concerned costume at left with move
     nei "Vil... {p}are you there?"
     "Neige is welcomed by silence, it seems like the house is empty. At least he hopes that the house is empty."
     "He moves slowly walking in. Trying to get a grand look of the room he struggles to notice anything fully."
@@ -25,10 +24,12 @@ label chapter1:
     nei "...well, I guess it can't be helped."
     "Neige tried to laugh as he went to take his phone out of his pocket."
     nei "Maybe..."
-    "He turned his "
-    "He can't get a full look at the room and its contents, and that isn't helped by the fact that it's so late at night and Vil hasn't left a single light on."
-    "The floor up until only a couple paces inside seems to be littered with thousands of shards of broken glass. Anything reflective seems to be shattered into glistening fragments of what could have been."
-    "It seems like someone must've fought in here. Neige doesn't know how or why else Vil's couch or coffee table would be used as a barracade."
+    "He turned on the flashlight, and while the room was far easier to see it wasn't like the entire environment was bathed in light."
+    "Now that he had any kind of light he was able to get some kind of vision in this situation. Scanning the room he made a little noise of discomfort."
+    "The floor up until only a couple paces inside seems to be littered with thousands of shards of broken glass. Anything reflective seems to be shattered into glistening fragments."
+    show Neige thinking costume
+    nei "It looks like a fight broke out in here..."
+    "Neige doesn't know how or why else Vil's couch or coffee table would be used as a barracade."
     "Neige sighs, acting as if his heart grew 10lbs heavier."
     "He hasn't heard from Vil, and it's not like Vil would willingly leave his home like this. Neige shivers at the implications."
     "He hesitantly takes a step into Vil's living room. The air is as crisp as an apple, sharp as a blade, and much to thin to breathe in, leaving Neige feeling awfully light-headed."
@@ -40,7 +41,7 @@ label chapter1:
     "And every additional second in Vil's house made it all the more evident that something was wrong."
     scene bg_VilHouse
     "The gears begin turning in Neige's head until suddenly he threw himself backwards a couple steps as he realized the implications."
-    show neige concerned
+    show neige concerned costume 
     "Neige didn't know why he was shouting really, he didn't know what else he could do either. It felt like this entire place dampened his voice. Muting him as though his voice, and by extension him, were never meant to exist in this space in the first place."
     hide neige
     "Neige needed to find Vil now. But... he didn't know where to check."
@@ -48,8 +49,6 @@ label chapter1:
     menu:
         "Upstairs":
             jump moviestairs
-        "Kitchen":
-            jump moviekitchen
         "Bathroom":
             jump moviebathroom
 
@@ -59,7 +58,7 @@ label moviestairs:
     "There was something off with what was upstairs. The air seemed to still, and the fine particulate matter that constantly floats in the air seemed to never cross that threshold. The air up there untouched by the dregs down below."
     "He couldn't fully make out what was up there all he was certain of was that whatever it was did not seem to work on the same reality as him."
     "if it was then the dust in the air shouldn't seem like it just bounces off the empty space, like there was a ceiling there."
-    show neige hesitant at center
+    show neige hesitant costume at center
     nei "Well... I don't want to do this but Vil needs me!"
     "Neige shut his eyes as hard as he could so that he could and took as many hesitant steps over as he could."
     "It felt excruciating to do, but not doing it could spell out who knows what horrible fate for Vil..."
@@ -68,7 +67,7 @@ label moviestairs:
     scene bg_housestairs
     "By the time all of his anxities were quelled he realized that he had already gotten upstairs."
     "The house itself seemed to be normal, but at the top of the stairs he again found another shattered mirror."
-    show neige scared
+    show neige scared costume
     nei "Oh..."
     extend "I never realized... how many mirrors you've had until now..."
     "Neige let out a hesitant laugh."
@@ -88,14 +87,6 @@ label moviestairs:
     #cue Nightmare creature behind Neige talking to him and trying to touch him and get him to look at it
     mysteryman "{cps=*0.33}..."
     "Neige felt light breathing down his neck, it wasn't like he could hear it but he could {i}something{/i} that resembled breath but cold tickle his neck."
-
-label moviekitchen:
-    "Neige decided the best course of action would be going into Vil's kitchen. Vil had all his knives and knife-adjacent objects in there."
-    "Even if Vil wasn't in there he could get at least something to defend himself from whatever Vil was fighting in his own home."
-    scene bg_housekitchen
-    "Neige looked around the kitchen. It wasn't in disarray per say but it sure was clear that something had happened."
-    "... Neige grabbed a knife."
-    nei "Well... I wouldn't want to do this but I still have no clue what's going on here..."
 
 label moviebathroom:
     "Of course! The bathroom! Why didn't he think of it sooner?"
@@ -125,17 +116,17 @@ label moviebathroom:
             "It was smashed through."
             "He thinks he sees something in the corner of the mirror."
             "In fact, he thinks th-"
-            screen jumpscare("")#remember to add jumpscare location marker
+            show screen jumpscare("")#remember to add jumpscare location marker
         "Leave and check another room":
             "Neige decided that he didn't want to linger in the room. He grimaced, which looked wrong on his angelic face and decided he'd have to check some place else."
             "Neige took a hesitant step outside and-"
-            screen jumpscare("")#2nd jumpscare marker
+            show screen jumpscare("")#2nd jumpscare marker
 
 label endoffilming:
     ("Director") "That's a wrap!"
     show director at left
     ("Director")"Neige, that was beautiful! I could almost think you were going to die if it wasn't for Fred sticking that camera in your face!"
-    show Neige happy at midright
+    show Neige happy costume at midright
     nei "Oh! Really? That's such a nice thing to say. But, I think that Vil was the real star here."
     nei "I don't think I could have performed nearly as well if he didn't do such a good job with his role."
     "Vil walked out of the hall of mirrors and all of its shards of movie glass. If he didn't get this fake blood off his face now he might actually kill someone."
@@ -152,3 +143,15 @@ label endoffilming:
     scene bg_backlot
     "And chase he sure did."
     "Vil soon found himself with a little annoyance behind him that he couldn't shake. He had thought that he'd made himself clear but it seems like he'd have to be downright rude in order for Neige to leave him alone!"
+    show Vil costume thinking
+    vi "Does he not have anything better to do!?"
+    hide Vil
+    show Vil costume annoyed
+    #figure out how to make him sound less like he's angry with Neige for existing
+    vi "Neige is there anything that you think you could be doing right now?"
+    hide vil
+    show Vil costume annoyed at midleft
+    show Neige costume neu at midright
+    nei "Oh! I have a lot less to do to get out of my costume I guess. My costume's honestly comfortable enough I could wear it off set if I wanted to."
+    "Neige let out a giggle as he looked at Vil."
+    nei "Is that an issue?"
