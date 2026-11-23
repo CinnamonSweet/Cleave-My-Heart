@@ -155,3 +155,22 @@ label endoffilming:
     nei "Oh! I have a lot less to do to get out of my costume I guess. My costume's honestly comfortable enough I could wear it off set if I wanted to."
     "Neige let out a giggle as he looked at Vil."
     nei "Is that an issue?"
+    vi "No."
+    hide Vil
+    hide Neige
+    "An awkward silence overtook the two as they continued walking. Vil continued to his dressing room."
+    show Neige costume sweet at center
+    nei "You know...{p} I really like working with you Vil..."
+    menu:
+        "Thank You.":
+            NeigeLove =+ 1
+            hide Neige
+            show Neige costume neu at midright
+            show Vil costume fakenice at midleft
+            vi "Oh, thank you. It's quite the experience working with you as well."
+            "Vil smiled a fake smile dripping with poison, while Neige got a smaller more natural and sweet smile on his face."
+            "Neige continued to trot behind them"
+        "I don't like working with you.":
+            return
+        "":
+
