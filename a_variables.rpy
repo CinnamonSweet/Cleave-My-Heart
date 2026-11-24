@@ -7,9 +7,9 @@ default RookLove = 0
 default TreyLove = 0
 default LiliaLove = 0
 default TreyLust = 0
+default NeigeLove = 0
 default dayofmonth = 3 #The first day where date matters in the game is the 3rd of September
 default dayofweek = 0 #0 is Monday
-default 
 
 
 #booleans
