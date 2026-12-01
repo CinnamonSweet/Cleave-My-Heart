@@ -1,8 +1,9 @@
 layeredimage vil:
     group torso:
         attribute standard:
+        #images/vchar/standardbody.png
         #this is his school uniform
-    always "images/VilCharacters/V_Head.png"
+    always "images/vchara/V_Head.png"
     group face:
         attribute neu:
             #standard face
@@ -11,15 +12,15 @@ layeredimage vil:
 layeredimage neige:
     group torso:
         attribute standard:
-            "images/NeigeCharacters/N_Body.png"
-    always "images/NeigeCharacters/N_Head.png"
+            "images/nchara/nstandardbody.png"
+    always "images/nchara/nhead.png"
     group faceeffects:
         attribute blush:
-            "images/NeigeCharacters/N_Blush.png"
+            "images/nchara/nblush.png"
         attribute blood:
-            "images/NeigeCharacters/N_Blood.png"
+            "images/nchara/nblood.png"
     group face:
         attribute neu:
-            "images/NeigeCharacters/N_Face01.png"
+            "images/nchara/nneu.png"
         attribute sweet:
-            "images/NeigeCharacters/N_Face02.png"
+            "images/nchara/nsweet.png"
