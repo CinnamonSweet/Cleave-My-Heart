@@ -6,11 +6,11 @@ default CaterLove = 0
 default RookLove = 0
 default TreyLove = 0
 default LiliaLove = 0
-default TreyLust = 0
 default NeigeLove = 0
+default TreyLust = 0
 default dayofmonth = 3 #The first day where date matters in the game is the 3rd of September
-default dayofweek = 0 #0 is Monday
-
+default dayofweek = 0 #0 is Monday 
+default morality = 5 #Different morality levels affect different gameplay elements throughout the process and affect what endings you can unlock
 
 #booleans
 default NeigeUnlocked = False
@@ -34,8 +34,6 @@ define li = Character("Lilia", color = "D611A4") #hot pink
 define ia = Character("Idia", color ="2727F5")
 define le = Character("Leona", color = "FDB621") #dusty yellow
 define nei = Character("Neige", color = "8CB7F5") #change the color to like a baby blue
-define hr1 = Character("Heartslaybyul Student A", color = "BA0909")
-define sv1 =Character("Savanaclaw Student A", color = "BD6808")
 define mysteryman = Character("???", color = "FFFFFF")#change the color to be something like a stark white
 
 #inventorystuff
@@ -63,6 +61,7 @@ default playerallotherclasses = 5
 default playerchar = 7 #starts as a 7 because you are Vil Schoenheit, should decay naturally if you don't talk to ppl but cannot reach 0 unlike other stats bc Vil Schoenheit 
 #dynamically can alter (e.g. common sense can be altered by choosing key choices such as who you'd like to hang out with alone between Normal McNormalson and Rook Hunt)
 default playercomsen = 3
+default playermorality = 5 #Different morality levels affect different gameplay elements throughout the game and affect what ending you get, you can go through the same route and get a completely different ending in certain cases depending on morality
 default playerblot = 0 #works inversely to every other stat; the higher it is the worse it is
 
 
